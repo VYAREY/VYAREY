@@ -6,10 +6,10 @@
 
 <div align="center">
 
-<a href="https://enc3ll.github.io/asakaro">
+<a href="https://vyarey.github.io/asakaro">
   <img src="panel_asakaro.svg" width="49%" alt="ASAKARO — Markdown Editor" />
 </a>
-<a href="https://enc3ll.github.io/CLS">
+<a href="https://vyarey.github.io/CLS">
   <img src="panel_cls.svg" width="49%" alt="CLS — Card Learning System" />
 </a>
 
