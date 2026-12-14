@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="terminal.svg?v=3" width="100%" height="500" alt="ENC3LL — DYSTOPIA/OS" />
+  <img src="terminal.svg?v=3" width="100%" height="500" alt="VYAREY — DYSTOPIA/OS" />
 </div>
 
 <br/>

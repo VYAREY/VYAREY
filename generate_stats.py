@@ -3,7 +3,7 @@ import os
 import json
 from datetime import datetime, timezone
 
-GITHUB_USER = "ENC3LL"
+GITHUB_USER = "VYAREY"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
 headers = {
@@ -148,7 +148,7 @@ def generate_svg(repo_count: int, recent_repo: dict) -> str:
 
   <!-- ── IDENTITY ── -->
   <text x="48" y="110" font-family="'Courier New', monospace" font-size="36" fill="#c0392b"
-        letter-spacing="8" filter="url(#glow-red)" class="flicker" font-weight="bold">ENC3LL</text>
+        letter-spacing="8" filter="url(#glow-red)" class="flicker" font-weight="bold">VYAREY</text>
   <text x="48" y="138" font-family="'Courier New', monospace" font-size="11" fill="#3a6070" letter-spacing="4">SYSTEM_ARCHITECT  //  SECTOR UNKNOWN</text>
   <rect x="48" y="146" width="200" height="1" fill="#c0392b" opacity="0.5"/>
   <rect x="48" y="147" width="60"  height="1" fill="#c0392b" opacity="0.2"/>
@@ -189,7 +189,7 @@ def generate_svg(repo_count: int, recent_repo: dict) -> str:
     <tspan x="520" y="231" fill="#152e40">  timeout · icmp_seq 2</tspan>
     <tspan x="520" y="249" fill="#102840">  ···</tspan>
     <tspan x="520" y="275" fill="#2a4a5a">$ whoami</tspan>
-    <tspan x="520" y="293" fill="#1e3a4a">  enc3ll — node unregistered</tspan>
+    <tspan x="520" y="293" fill="#1e3a4a">  VYAREY — node unregistered</tspan>
     <tspan x="520" y="311" fill="#1a3445">  clearance : unknown</tspan>
     <tspan x="520" y="337" fill="#3a6070">$ _</tspan>
     <tspan fill="#3a6070" class="cursor">█</tspan>
@@ -223,7 +223,7 @@ def generate_svg(repo_count: int, recent_repo: dict) -> str:
     <tspan x="520" y="362" font-size="9"  fill="#2a4555" letter-spacing="3">CONTACT  //  OPEN TO WORK</tspan>
     <tspan x="520" y="384" font-size="11" fill="#4a7a90">✉  encell@asakaro.ru</tspan>
     <tspan x="520" y="402" font-size="11" fill="#4a7a90">⬡  linkedin · vyacheslav-blagodarov</tspan>
-    <tspan x="520" y="420" font-size="11" fill="#4a7a90">⌥  github.com/ENC3LL</tspan>
+    <tspan x="520" y="420" font-size="11" fill="#4a7a90">⌥  github.com/VYAREY</tspan>
   </text>
 
   <!-- ── BOTTOM BAR ── -->
