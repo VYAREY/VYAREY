@@ -1,24 +1,38 @@
-<div align="center">
-  <img src="terminal.svg?v=3" width="100%" height="500" alt="VYAREY — DYSTOPIA/OS" />
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/still.svg">
+    <img src="assets/skyline.svg" width="100%" alt="VYAREY — engineering portfolio">
+  </picture>
+  <a href="https://github.com/VYAREY?tab=repositories"><img src="terminal.svg" width="100%" alt="Repository counts and latest push — browse public repositories"></a>
+</p>
 
-<br/>
+<h3><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/neural-still.svg">
+  <img src="assets/neural.svg" width="100%" alt="Neural networks">
+</picture></h3>
 
-<div align="center">
+Neural network design, training, and experimental validation in PyTorch and Triton.
 
-<a href="https://vyarey.github.io/asakaro">
-  <img src="panel_asakaro.svg" width="49%" alt="ASAKARO — Markdown Editor" />
-</a>
-<a href="https://vyarey.github.io/CLS">
-  <img src="panel_cls.svg" width="49%" alt="CLS — Card Learning System" />
-</a>
+**[ANN-GPT](https://github.com/VYAREY/ANN-GPT)** · Decoder-only transformer  
+**[SwiGLU](https://github.com/VYAREY/SwiGLU)** · Fused Triton kernel with forward and gradient checks
 
-</div>
+<h3><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/games-still.svg">
+  <img src="assets/games.svg" width="100%" alt="Game development">
+</picture></h3>
 
-<br/>
+**Unity** · Game in development  
+**Unreal Engine 5** · Gameplay mechanics and engine exploration, including a [C++ locomotion prototype](https://github.com/VYAREY/UnrealEngine5_MoverTutorial) for surface friction and braking
 
-<div align="center">
-  <a href="https://modrinth.com/user/ENCELL">
-    <img src="https://modfolio.creeperkatze.dev/modrinth/user/ENCELL" alt="ENCELL Modrinth Stats"/>
-  </a>
-</div>
+<h3><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/apps-still.svg">
+  <img src="assets/apps.svg" width="100%" alt="Apps and web">
+</picture></h3>
+
+Personal projects across desktop and web. [Win-Spotlight](https://github.com/VYAREY/Win-Spotlight) is a Windows launcher, [CRYSTAL](https://github.com/VYAREY/enc3ll.github.io/releases/latest) is a Markdown editor, and [CLS](https://github.com/VYAREY/enc3ll.github.io/blob/main/CLS.html) is a flashcard app.
+
+---
+
+<p align="center">
+  <a href="mailto:encell@asakaro.ru"><strong>Email</strong></a>&nbsp;·&nbsp;<a href="https://www.linkedin.com/in/vyacheslav-blagodarov/">LinkedIn</a>&nbsp;·&nbsp;<a href="https://modrinth.com/user/ENCELL">Modrinth</a>&nbsp;·&nbsp;<a href="https://github.com/VYAREY?tab=repositories">Repos</a>
+</p>

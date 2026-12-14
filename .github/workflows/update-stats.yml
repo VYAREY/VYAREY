@@ -1,39 +1,45 @@
-name: Update README Stats
+name: Update profile activity
 
 on:
   schedule:
-    - cron: '0 */6 * * *'   # каждые 6 часов
-  workflow_dispatch:          # можно запустить вручную из GitHub UI
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
   push:
     branches: [main]
+    paths:
+      - 'generate_stats.py'
+      - '.github/workflows/update-stats.yml'
+      - 'README.md'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
 
 jobs:
-  update-stats:
+  update:
+    if: github.repository_owner_id == '115151211' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    permissions:
-      contents: write         # нужно чтобы коммитить SVG обратно
-
+    timeout-minutes: 5
     steps:
-      - name: Checkout repo
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          python-version: '3.11'
-
-      - name: Install dependencies
-        run: pip install requests
-
-      - name: Generate SVG
+          ref: main
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Render repository activity
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_READ_TOKEN: ${{ secrets.PROFILE_READ_TOKEN }}
         run: python generate_stats.py
-
-      - name: Commit updated SVG
+      - name: Save only changed activity
         run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add terminal.svg
-          git diff --staged --quiet || git commit -m "chore: auto-update terminal stats"
-          git push
+          git add -- terminal.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update profile activity"
+          git push origin HEAD:main
