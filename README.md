@@ -24,6 +24,9 @@ Neural network design, training, and experimental validation in PyTorch and Trit
 **Unity** · Game in development  
 **Unreal Engine 5** · Gameplay mechanics and engine exploration, including a [C++ locomotion prototype](https://github.com/VYAREY/UnrealEngine5_MoverTutorial) for surface friction and braking
 
+**[VYAREY's Water](https://github.com/VYAREY/UE5-Water-simulation-plugin)** · UE 5.9 water simulation plugin with sloshing, rim overflow, and leaks  
+**[DevTool-UE5.9](https://github.com/VYAREY/DevTool-UE5.9)** · Physics playtesting toolkit for grabbing, rotating, throwing, freezing, and resetting objects
+
 <h3><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/apps-still.svg">
   <img src="assets/apps.svg" width="100%" alt="Apps and web">
